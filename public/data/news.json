@@ -1,5 +1,125 @@
 [
   {
+    "id": "ot6ykaoef",
+    "title": "Ryanair estrena nuevos vuelos desde Zaragoza, con regresos para madrugadores",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/18/ryanair-estrena-nuevos-vuelos-desde-zaragoza-con-regresos-para-madrugadores-2078409.html",
+    "pub_date": "2026-12-18T19:11:07.000Z",
+    "summary": "Las conexiones aéreas comenzarán a finales de marzo y la vuelta a la capital aragonesa será antes de las 9.00...",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/01/27/ryanair.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "hg9biakkh",
+    "title": "Los cines de Zaragoza, a rebosar de nuevo ante el esperado estreno de \"Dune\": \"Se han juntado las dos grandes películas del año\"",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/cultura/cines-zaragoza-rebosar-nuevo-esperado-estreno-dune/202612181955571029396.html",
+    "pub_date": "2026-12-18T18:55:57.000Z",
+    "summary": "La tercera parte de la saga de Villeneuve ha llegado este viernes a los cines...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/18/2026121819493582359.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "7agjbyydm",
+    "title": "Ion Aramendi lleva su programa en Telecinco a La Seo: \"Soy muy fan de Zaragoza\"",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/ion-aramendi-lleva-su-programa-telecinco-seo-soy-muy-fan-zaragoza-2078376.html",
+    "pub_date": "2026-12-18T18:48:51.000Z",
+    "summary": "El mal tiempo y las obras de la plaza del Pilar no impidieron que 'La tarde se mueve' se emitiera en directo desde la capital aragonesa ante un público curioso....",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b25648d4a4179-90460745.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "08i6smsyl",
+    "title": "De paletilla de ternasco a tarta de la abuela: así comerán los pacientes del Hospital Miguel Servet esta Navidad",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/sanidad/paletilla-ternasco-tarta-abuela-asi-comeran-pacientes-servet-navidad/202612181947091029393.html",
+    "pub_date": "2026-12-18T18:47:09.000Z",
+    "summary": "El servicio de Cocina del hospital zaragozano ha preparado cinco menús especiales adaptados a las necesidades de los ingresados...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/06/22/2026062211105026599.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "gxfq1a3mh",
+    "title": "Palacio de Larrinaga, una villa ecléctica construida por amor escondida en Zaragoza",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/cultura/palacio-larrinaga-villa-eclectica-construida-amor-escondida-zaragoza/20210724120049791676.html",
+    "pub_date": "2026-12-18T18:27:00.000Z",
+    "summary": "Ubicado en el barrio Montemolín, se levantó en 1920 en la que hoy es la calle Miguel Servet de Zaragoza...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2024/07/05/2024070510353827885.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "1fwaqztve",
+    "title": "Farmacias de guardia en Zaragoza este sábado, 19 de diciembre",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/zaragoza/farmacias-guardia-zaragoza-sabado-19-diciembre/202612181900141027992.html",
+    "pub_date": "2026-12-18T18:00:14.000Z",
+    "summary": "Esta es la lista detallada de las farmacias de guardia disponibles este sábado, 19 de diciembre...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2024/12/09/2024120919132125158.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "oj820705y",
+    "title": "El Colegio de Abogados de Zaragoza distingue a Pedro J. Canut con su Medalla al Mérito",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/sociedad/colegio-abogados-zaragoza-distingue-pedro-j-canut-medalla-merito/202612181851591029369.html",
+    "pub_date": "2026-12-18T17:51:59.000Z",
+    "summary": "El reconocimiento al abogado especializado en Derecho tecnológico coincide con el vigésimo aniversario de la empresa zaragozana Coloriuris...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/18/2026121818495276029.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "cg4kmy3xy",
+    "title": "Aviso a los abonados del Real Zaragoza: LaLiga alerta de posibles estafas tras un robo de datos",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/real-zaragoza/abonados-zaragoza-estafas-robo-datos/202612181833251029359.html",
+    "pub_date": "2026-12-18T17:33:25.000Z",
+    "summary": "LaLiga advierte del riesgo de suplantaciones de identidad a través de correos electrónicos, SMS, mensajes de WhatsApp o llamadas telefónicas...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/13/2026121323423918622.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "0gvz1ee4p",
+    "title": "Amaral, Kase.O y la Virgen del Pilar dan ritmo al directo de 'La tarde se mueve' de Telecinco en Zaragoza: \"¡Qué imagen más increíble y qué gente más maravillosa!",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/amaral-kase-virgen-pilar-directo-tarde-se-mueve-telecinco-zaragoza-2078367.html",
+    "pub_date": "2026-12-18T17:29:45.000Z",
+    "summary": "La plaza de La Seo ha sido protagonista esta tarde en televisión, convertida por unas horas en un plató y desde donde se ha emitido el programa....",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b256f730186a0-88244641.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "og4eyz2zs",
+    "title": "Ibai anuncia de forma enigmática que ya no hablará de la alineación del Real Zaragoza",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/real-zaragoza/ibai-anuncia-enigmatica-hablara-alineacion/202612181814431029346.html",
+    "pub_date": "2026-12-18T17:14:43.000Z",
+    "summary": "El técnico del Real Zaragoza considera que puede obtenerse esa información por otras vías y, por tanto, él no la facilitará....",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/16/2026121602005521727.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "i5yjloi29",
+    "title": "Así era Zaragoza durante los Sitios: la web que permite recorrer en 3D la ciudad de 1808",
+    "original_source": "Aragón Digital",
+    "link": "https://www.aragondigital.es/articulo/cultura/asi-era-zaragoza-sitios-web-permite-recorrer-3d-ciudad-1808/202612181803041029343.html",
+    "pub_date": "2026-12-18T17:03:04.000Z",
+    "summary": "El zaragozano Javier Escorihuela ha desarrollado la web Inmortal coincidiendo con el 218 aniversario del Segundo Sitio de Zaragoza...",
+    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/18/2026121817515217418.jpg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "mmqmhgftv",
+    "title": "El próximo gran barrio de Zaragoza echa a andar: adjudicadas las obras de Parque Venecia 2 para construir 1.115 viviendas",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/18/proximo-gran-barrio-zaragoza-echa-andar-adjudicadas-obras-parque-venecia-construir-viviendas-2078310.html",
+    "pub_date": "2026-12-18T15:07:29.000Z",
+    "summary": "La intención de los promotores es que las obras puedan iniciarse durante el primer trimestre de 2027, con una duración prevista de 24 meses. La urbanización costará casi 21 millones de euros más IVA....",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2025/04/23/parque-venecia-2-1.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
     "id": "hlf9mfuso",
     "title": "Rueda de prensa de Ibai Gómez, entrenador del Real Zaragoza, en directo",
     "original_source": "Heraldo de Aragón",
@@ -80,6 +200,16 @@
     "category": "ZARAGOZA"
   },
   {
+    "id": "y7zk0c4ki",
+    "title": "El Café Moderno de Zaragoza echa el cierre y La Parada Gran Vía le da el relevo de inmediato",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/gastronomia/2026/12/18/cafe-moderno-echa-cierre-parada-gran-via-le-da-relevo-inmediato-2078312.html",
+    "pub_date": "2026-12-18T13:01:34.000Z",
+    "summary": "El nuevo proyecto lo abre uno de los socios del bar Montesol, que aspira a ofrecer una versión mejorada de este popular establecimiento....",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b252b9ba685f3-09538372.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
     "id": "eqpd6thfl",
     "title": "Casademont Zaragoza no cierra la puerta a un futuro regreso de Mariona Ortiz: \"Si se da esa hipótesis, la estudiaremos\"",
     "original_source": "Aragón Digital",
@@ -127,6 +257,16 @@
     "pub_date": "2026-12-18T06:54:49.000Z",
     "summary": "Francho Serrano e Iván Azón sellan el pase del Getafe y Samed Bazdar accede a octavos de la Conference League con el Sint-Truidense....",
     "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/10/23/6adaef9e487782-99271120.r_d.1489-652-6400.jpeg",
+    "category": "ZARAGOZA"
+  },
+  {
+    "id": "ocem6v3fd",
+    "title": "Horario y dónde ver gratis el partido Casademont Zaragoza-Baxi Ferrol",
+    "original_source": "Heraldo de Aragón",
+    "link": "https://www.heraldo.es/noticias/deportes/baloncesto/2026/12/18/horario-dodne-ver-gratis-partido-casademont-zaragoza-baxi-ferrol-2078128.html",
+    "pub_date": "2026-12-18T04:00:00.000Z",
+    "summary": "El conjunto aragonés se mide este sábado con las gallegas en la decimotercera jornada de la Liga Femenina....",
+    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/04/25/69ed08440d6be5-89118055.jpeg",
     "category": "ZARAGOZA"
   },
   {
@@ -2297,96 +2437,6 @@
     "pub_date": "2026-12-08T21:00:00.000Z",
     "summary": "La gigafactoría de Stellantis ha sido un polo de atracción tanto para grandes grupos como pequeños inversores que buscan abrir negocios en la capital aragonesa....",
     "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b0ff7e09add93-42444573.jpeg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "3hpn652s3",
-    "title": "Investigan a un conductor de 20 años que estrelló su coche en Zaragoza de madrugada mientras conducía ebrio",
-    "original_source": "Heraldo de Aragón",
-    "link": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/08/investigan-conductor-20-anos-estrello-coche-zaragoza-madrugada-mientras-conducia-ebrio-2075597.html",
-    "pub_date": "2026-12-08T19:39:32.000Z",
-    "summary": "El turismo volcó a la altura del túnel interior de la N-232 en dirección a la Cartuja Baja y sufrió importantes daños materiales. No hubo que lamentar heridos....",
-    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b1859d6de58f0-62022741.jpeg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "miak8eg4b",
-    "title": "​Multitudinario ambiente 'prenavideño' en Zaragoza: más de un millón de personas pasan por la plaza del Pilar desde el encendido de luces",
-    "original_source": "Heraldo de Aragón",
-    "link": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/08/ambiente-prenavideno-multitudinario-zaragoza-millon-personas-pasan-plaza-pilar-desde-encendido-luces-2075568.html",
-    "pub_date": "2026-12-08T18:21:04.000Z",
-    "summary": "Como cada Navidad, una de las atracciones preferidas ha sido la pista de patinaje sobre hielo, que ha registrado más de 4.000 usos desde el 27 de noviembre....",
-    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/06/6b15ac0a549c51-94234841.jpeg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "kjl6xvr4j",
-    "title": "Farmacias de guardia en Zaragoza este miércoles, 9 de diciembre",
-    "original_source": "Aragón Digital",
-    "link": "https://www.aragondigital.es/articulo/zaragoza/farmacias-guardia-zaragoza-miercoles-9-diciembre/202612081900001025484.html",
-    "pub_date": "2026-12-08T18:00:00.000Z",
-    "summary": "Esta es la lista detallada de las farmacias de guardia disponibles este miércoles, 9 de diciembre...",
-    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2024/12/10/2024121019365830086.jpg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "1sypptaih",
-    "title": "Dos catadores aragoneses elegirán al mejor aceite de oliva del mundo en un certamen en Zaragoza",
-    "original_source": "Aragón Digital",
-    "link": "https://www.aragondigital.es/articulo/sociedad/dos-catadores-aragoneses-elegiran-mejor-aceite-oliva-mundo-certamen-zaragoza/202612081830401026905.html",
-    "pub_date": "2026-12-08T17:30:40.000Z",
-    "summary": "Una empresa aragonesa organiza la  AOVE World Cup que marcha ya por su cuarta edición y cuenta con un jurado internacional...",
-    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/03/19/2026031917422399424.jpg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "ycn2vx9qi",
-    "title": "Muere el abogado zaragozano Bernardo Cremades, pionero en el arbitraje internacional",
-    "original_source": "Heraldo de Aragón",
-    "link": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html",
-    "pub_date": "2026-12-08T17:22:06.000Z",
-    "summary": "Académico numerario de la Real Academia de Jurisprudencia y Legislación de España, también recibió distinciones en Francia y Alemania....",
-    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b182f2f3e23c6-88673736.jpeg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "vuo7mcorf",
-    "title": "Zaragoza ya mira a las próximas Navidades: más decoración y una inversión de 6,6 millones hasta 2029",
-    "original_source": "Aragón Digital",
-    "link": "https://www.aragondigital.es/articulo/zaragoza/zaragoza-mira-proximas-navidades-mas-decoracion-inversion-66-millones-2029/202612081756571026898.html",
-    "pub_date": "2026-12-08T16:56:57.000Z",
-    "summary": "El proyecto de presupuestos municipales contempla dos millones de euros para la ornamentación navideña en 2027...",
-    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/08/2026120817523181036.jpg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "hq5dppb1i",
-    "title": "Un año del renovado Jardín Botánico de Zaragoza: los ecologistas cifran en 30 las especies perdidas",
-    "original_source": "Aragón Digital",
-    "link": "https://www.aragondigital.es/articulo/zaragoza/ano-renovado-jardin-botanico-zaragoza-ecologistas-cifran-30-especies-perdidas/202612081743271026893.html",
-    "pub_date": "2026-12-08T16:43:27.000Z",
-    "summary": "La Mesa del Árbol de Zaragoza pide reforzar el valor ecológico del espacio y pone el foco en la iluminación, la señalización y el cuidado del arbolado...",
-    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/08/2026120817472934122.jpg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "l4v3l1u5r",
-    "title": "El ala-pívot Melvin Ejim, nuevo fichaje del Casademont Zaragoza",
-    "original_source": "Aragón Digital",
-    "link": "https://www.aragondigital.es/articulo/basket-zaragoza/ala-pivot-melvin-ejim-nuevo-fichaje-casademont-zaragoza/202612081722121026891.html",
-    "pub_date": "2026-12-08T16:22:12.000Z",
-    "summary": "El jugador canadiense llega del Ilerna Lleida para reforzar la plantilla tras la lesión en el último partido de Jaime Fernández...",
-    "image_url": "https://www.aragondigital.es/media/aragondigital/images/2026/12/08/2026120817223282560.jpg",
-    "category": "ZARAGOZA"
-  },
-  {
-    "id": "c3ubxd19h",
-    "title": "Sem Westerveld enseña los guantes en el Real Zaragoza",
-    "original_source": "Heraldo de Aragón",
-    "link": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/08/sem-westerveld-ensena-los-guantes-real-zaragoza-2075525.html",
-    "pub_date": "2026-12-08T14:59:06.000Z",
-    "summary": "El portero holandés ya para más que encaja, es el que menos goles recibe del grupo y sus paradas ya pesan en los resultados del Real Zaragoza. Además, ya es el mejor guardameta de la categoría en precisión de pase....",
-    "image_url": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b1736446b6aa0-06609844.jpeg",
     "category": "ZARAGOZA"
   }
 ]
